@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hazarigold - Official App Support</title>
+  <style>
+    :root {
+      --bg-color: #093220;
+      --card-bg: #0F3826;
+      --card-border: #1B4230;
+      --gold-primary: #CD9E36;
+      --gold-accent: #F9DF7B;
+      --text-main: #FFFFFF;
+      --text-muted: #ADCDC0;
+      --green-accent: #30CC5F;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 30px;
+      background: linear-gradient(180deg, #153C2A 0%, var(--bg-color) 100%);
+      border-radius: 16px;
+      border: 1px solid var(--card-border);
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--gold-accent);
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-primary);
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      background-color: rgba(205, 158, 54, 0.15);
+      color: var(--gold-accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 22px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      color: var(--gold-accent);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--gold-primary);
+      color: #000000;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--gold-accent);
+    }
+
+    .section-title {
+      font-size: 22px;
+      color: var(--gold-accent);
+      margin-bottom: 20px;
+      text-align: center;
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 10px;
+    }
+
+    .faq-container {
+      background-color: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 30px;
+      margin-bottom: 40px;
+    }
+
+    .faq-item {
+      margin-bottom: 20px;
+    }
+
+    .faq-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .faq-item h4 {
+      font-size: 16px;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .faq-item p {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .contact-form {
+      background-color: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 30px;
+      margin-bottom: 40px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+      background-color: #062517;
+      color: var(--text-main);
+      font-size: 14px;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold-primary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--text-muted);
+      font-size: 13px;
+      border-top: 1px solid var(--card-border);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo">HAZARIGOLD</div>
+      <h1>App Support & Help Center</h1>
+      <p>Need assistance with Hazarigold? We are here to help 24/7.</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-icon">💬</div>
+        <h3>WhatsApp Support</h3>
+        <p>Chat directly with our support team for instant inquiries.</p>
+        <a href="https://wa.me/971509364193?text=Hello%2C%20I%20need%20assistance%20with%20Hazarigold" target="_blank" class="btn">Message on WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📞</div>
+        <h3>Phone Support</h3>
+        <p>Speak directly to our bullion support team in Dubai, UAE.</p>
+        <a href="tel:+971509364193" class="btn">Call +971 50 936 4193</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">✉️</div>
+        <h3>Email Support</h3>
+        <p>Send us an email and we will respond within 24 hours.</p>
+        <a href="mailto:hazarigoldllc@gmail.com?subject=Hazarigold%20App%20Support" class="btn">Email Support</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-container">
+      <div class="faq-item">
+        <h4>Q: How often are live gold and silver spot rates updated?</h4>
+        <p>A: Spot rates for 24K, 22K, 21K, 18K Gold and Silver are streamed live in real-time in both AED and USD while the market is open.</p>
+      </div>
+      <hr style="border: 0; border-top: 1px solid var(--card-border); margin: 16px 0;">
+      <div class="faq-item">
+        <h4>Q: How do custom rate alerts work?</h4>
+        <p>A: You can set target buy or sell price thresholds in the Rate Alert tab. The app will monitor live rates and notify you when target prices are reached.</p>
+      </div>
+      <hr style="border: 0; border-top: 1px solid var(--card-border); margin: 16px 0;">
+      <div class="faq-item">
+        <h4>Q: How do I find official bank details for wire transfers?</h4>
+        <p>A: Go to the "Bank Details" tab in the Hazarigold app to view official company account numbers, IBAN, and bank information with 1-tap copy functionality.</p>
+      </div>
+      <hr style="border: 0; border-top: 1px solid var(--card-border); margin: 16px 0;">
+      <div class="faq-item">
+        <h4>Q: Where is Hazarigold located?</h4>
+        <p>A: Hazarigold LLC is headquartered in Dubai, United Arab Emirates. You can view our exact office coordinates in the Contact tab of the app.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-form">
+      <form action="mailto:hazarigoldllc@gmail.com" method="post" enctype="text/plain">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message / Support Issue</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%; cursor: pointer;">Submit Support Request</button>
+      </form>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Hazarigold LLC. All rights reserved. | Dubai, United Arab Emirates</p>
+    </footer>
+  </div>
+
+</body>
+</html>
